@@ -1,4 +1,4 @@
 # dummy
 this is my first repository 
-<br>
+\n
 Author : Pranay Bhatia
