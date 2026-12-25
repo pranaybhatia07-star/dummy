@@ -1,2 +1,4 @@
 # dummy
-hi &lt;br> this is my first repository &lt;br> Author : Pranay Bhatia
+this is my first repository 
+<br>
+Author : Pranay Bhatia
